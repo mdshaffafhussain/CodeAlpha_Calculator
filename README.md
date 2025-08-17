@@ -9,7 +9,6 @@ A stylish and responsive web-based calculator built with **HTML**, **CSS**, and 
 - Basic arithmetic operations: `+`, `-`, `×`, `÷`
 - Clear (`C`), Delete (`⌫`), and Equal (`=`)
 - Decimal point support
-- **Keyboard support** (e.g., `Enter`, `Backspace`, number & operator keys)
 
 ---
 
